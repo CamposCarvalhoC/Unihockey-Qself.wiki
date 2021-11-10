@@ -1,8 +1,9 @@
 # Unihockey QSelf
 
-Cédric Campos Carvalho
-Thomas Frantzen
-Henri Jaton
+## Membres
+* Cédric Campos Carvalho
+* Thomas Frantzen
+* Henri Jaton
 
 ## Description
 
