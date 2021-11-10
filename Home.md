@@ -6,6 +6,3 @@
 * Henri Jaton
 
 ## Description
-
-## Pages
-
