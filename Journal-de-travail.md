@@ -35,4 +35,6 @@ Diviser bloc par bloc (par rapport à la taille maximale de tous les marqueurs) 
 Le résultat des blox plots nous dit que la médiane ne semble pas être une bonne feature mais plutôt le max.
 
 Prochaine étape:
-Créer et tester un premier modèle machine learning pour la classification des blocs.
+Créer et tester un premier modèle machine learning pour la classification des blocs. Avec les features suivantes:
+* Max
+* Std
