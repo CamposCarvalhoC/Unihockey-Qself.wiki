@@ -18,5 +18,21 @@ Discussion avec l'enseignant :
 Récupérer la taille maximale d'un événement (passe/tir). Puis regarder bloc par bloc les features extraites (range max-min, quartiles, etc..).
 Regarder si nécessaire une superposition (par ex: de 50% de la taille) des blocs. 
 
-Prochaine étape :
+Prochaine étape:
 Diviser bloc par bloc (par rapport à la taille maximale de tous les marqueurs) et décider si c'est une passe, un tir ou rien.
+
+### 24 novembre 2021
+* Création des blocs sur le data.
+* Récupération de la *window size* (avec la taille maximale des blocs possédant un événement)
+* Norme du vecteur puis extraction des features.
+* Affichage des marqueurs par rapport aux blocs.
+* Affichage des blox plots.
+
+#### Application web
+* Installation Flask.
+* Tests avec librairie graphique plotly.
+
+Le résultat des blox plots nous dit que la médiane ne semble pas être une bonne feature mais plutôt le max.
+
+Prochaine étape:
+Créer et tester un premier modèle machine learning pour la classification des blocs.
