@@ -46,3 +46,4 @@ Créer et tester un premier modèle machine learning pour la classification des 
 * Affichage des features (2D et 3D).
 * Concaténation des données pour avoir plus d'échantillons pour la classifcation.
 * Suite et tests avec des classifieurs.
+* Duplication des données tirs et passes pour les classifeurs (avec bruit).
