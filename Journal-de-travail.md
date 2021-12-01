@@ -38,3 +38,11 @@ Prochaine étape:
 Créer et tester un premier modèle machine learning pour la classification des blocs. Avec les features suivantes:
 * Max
 * Std
+
+### 01 décembre 2021
+
+* Création d'une première classification avec `LogisticRegression`.
+* Recherche de nouvelles features (range, quantiles, max, etc..).
+* Affichage des features (2D et 3D).
+* Concaténation des données pour avoir plus d'échantillons pour la classifcation.
+* Suite et tests avec des classifieurs.
