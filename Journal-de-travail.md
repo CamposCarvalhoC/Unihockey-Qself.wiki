@@ -66,3 +66,5 @@ Prochaine étape:
 * Continuer la classification (avec d'autres classifieurs).
 * Faire de la `cross-validation`.
 * AppWeb : Terminer l'affichage du nombre de passes et tirs (histogramme).
+
+Idée : Essayer un modèle `autoencoder` sous forme d'anomaly detection pour entraîner sur des données sans mouvement. Donc il détectera une anomalie lors d'une passe ou un tir. Ensuite il faudra ajouter un autre modèle (Neural network ou classifieur simple) pour déterminer entre passe et tir.
