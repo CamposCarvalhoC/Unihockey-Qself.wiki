@@ -47,3 +47,22 @@ Créer et tester un premier modèle machine learning pour la classification des 
 * Concaténation des données pour avoir plus d'échantillons pour la classifcation.
 * Suite et tests avec des classifieurs.
 * Duplication des données tirs et passes pour les classifeurs (avec bruit).
+
+### 08 décembre 2021
+
+* Lecture des fichiers de données en mouvement.
+* Correction des marqueurs.
+* Ajout des marqueurs.
+* Affichage des données en mouvement.
+* Première classification des données en mouvement
+* Compte nombre passes et tirs
+
+#### Application web
+* Affichage des données temporelles.
+* Préparation des labels pour les comptes.
+
+Prochaine étape:
+* Ajouter des marqueurs pour les fichiers restants.
+* Continuer la classification (avec d'autres classifieurs).
+* Faire de la `cross-validation`.
+* AppWeb : Terminer l'affichage du nombre de passes et tirs (histogramme).
