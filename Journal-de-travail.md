@@ -68,3 +68,15 @@ Prochaine étape:
 * AppWeb : Terminer l'affichage du nombre de passes et tirs (histogramme).
 
 Idée : Essayer un modèle `autoencoder` sous forme d'anomaly detection pour entraîner sur des données sans mouvement. Donc il détectera une anomalie lors d'une passe ou un tir. Ensuite il faudra ajouter un autre modèle (Neural network ou classifieur simple) pour déterminer entre passe et tir.
+
+### 15 décembre 2021
+
+* Clean code avec classe utilitaire.
+* Réflexion sur les étapes futures.
+* Préparation des données pour le réseau de neuronne CNN.
+* Début du réseau de neuronne CNN
+
+Prochaine étape:
+* Finaliser le réseau de neuronne CNN.
+* Tester le réseau de neuronne CNN.
+* Essayer d'autres NN
