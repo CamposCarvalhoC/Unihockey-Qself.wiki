@@ -80,3 +80,16 @@ Prochaine étape:
 * Finaliser le réseau de neuronne CNN.
 * Tester le réseau de neuronne CNN.
 * Essayer d'autres NN
+
+
+### 22 décembre 2021
+
+* Finalisation d'un premier modèle CNN.
+* Tests sur le modèle.
+  * Over-fitting au niveau des données de *train*.
+  * Mauvais fonctionnement avec les données de *test*.
+  * `class_weights` : Modifie le poids pour l'équilibrage des classes mais ne marche pas super car donne trop d'importance à la classe (prédiction sur une seule classe par la suite).
+
+Prochaines étapes:
+* Modifier le Neural Network avec `keras-tuner`.
+* Labéliser d'autres données avec les marqueurs.
